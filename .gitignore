@@ -1,0 +1,22 @@
+# --- Target & Build ---
+target/
+*.class
+
+# --- Bases de données locales ---
+*.db
+
+# --- Fichiers d'environnement et logs ---
+*.log
+.env
+
+# --- IDEs & Outils (VS Code, IntelliJ, Eclipse) ---
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# --- Système ---
+.DS_Store
+Thumbs.db
